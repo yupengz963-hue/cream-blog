@@ -1,0 +1,48 @@
+---
+import ProfileCard from "../components/home/profile-card.astro";
+import ToolsChain from "../components/home/tools-chain.astro";
+import Heatmap from "../components/home/heatmap.astro";
+import SkillsFlow from "../components/home/skills-flow.astro";
+import StatsCard from "../components/home/stats-card.astro";
+import Projects from "../components/home/projects.astro";
+import Separator from "../components/home/separator.astro";
+import Writings from "../components/home/writings.astro";
+import Layout from "../layouts/main.astro";
+---
+
+<Layout title="Cream">
+  <div class="relative z-20 w-full max-w-7xl mx-auto mt-8 px-7 md:mt-12 lg:mt-16 xl:px-0">
+    <!-- 1. Profile Card -->
+    <div class="mb-6">
+      <ProfileCard />
+    </div>
+
+    <!-- 2. Skills Flow - 直接在个人简介下方 -->
+    <div class="mb-6">
+      <SkillsFlow />
+    </div>
+
+    <!-- 3. Heatmap -->
+    <div class="mb-6">
+      <Heatmap />
+    </div>
+
+    <!-- 4. Tools Chain -->
+    <div class="mb-6">
+      <ToolsChain />
+    </div>
+
+    <!-- 5. Stats Dashboard -->
+    <div class="mb-6">
+      <StatsCard />
+    </div>
+  </div>
+
+  <!-- 6. Projects Section -->
+  <Separator text="Check out my projects" />
+  <Projects />
+
+  <!-- 7. Writings Section -->
+  <Separator text="Some of my writing" />
+  <Writings />
+</Layout>

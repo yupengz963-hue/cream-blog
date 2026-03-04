@@ -1,0 +1,162 @@
+---
+import PageHeading from "../components/page-heading.astro";
+import Layout from "../layouts/main.astro";
+import { EXPERIENCE_YEARS } from "../consts";
+---
+
+<Layout title="关于我">
+  <section class="relative z-20 max-w-4xl mx-auto my-12 px-7 lg:px-0">
+    <PageHeading
+      title="关于我"
+      description="数据分析师 | 金融风控专家 | 数据可视化爱好者。专注于用数据驱动决策，从数据中发现商业价值。"
+    />
+
+    <!-- 个人简介卡片 -->
+    <div class="bg-slate-900/80 backdrop-blur-xl border border-white/10 rounded-3xl p-8 md:p-10 mb-12">
+      <h2 class="mb-4 text-2xl font-bold text-white">个人简介</h2>
+      <p class="text-base leading-8 text-slate-300 mb-4">
+        我是一名拥有{EXPERIENCE_YEARS}年数据分析经验的数据分析师，专注于金融风控与数据挖掘领域。曾在深圳市凌豪量化数据科技有限公司担任数据分析师，负责风险监控体系搭建与策略优化。
+      </p>
+      <p class="text-base leading-8 text-slate-300 mb-4">
+        核心专长包括：金融风控评分卡模型、客户流失预测、资产量化估值、SQL性能优化、Tableau/Power BI可视化等。擅长将复杂的业务需求转化为数据分析方案，通过机器学习算法驱动业务增长。
+      </p>
+      <p class="text-base leading-8 text-slate-300">
+        我相信数据是最好的决策工具。通过深入的数据分析和可视化，我帮助团队发现隐藏的商业机会，优化业务流程，提升决策效率。
+      </p>
+    </div>
+
+    <!-- 核心技能 -->
+    <div class="bg-slate-900/80 backdrop-blur-xl border border-white/10 rounded-3xl p-8 md:p-10 mb-12">
+      <h2 class="mb-6 text-2xl font-bold text-white">核心技能</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-gradient-to-br from-blue-500/10 to-cyan-500/10 border border-blue-500/20 rounded-2xl p-4">
+          <h3 class="text-lg font-bold text-blue-300 mb-3">🧠 数据建模</h3>
+          <ul class="space-y-2 text-slate-300 text-sm">
+            <li>✓ Python / Sklearn</li>
+            <li>✓ 机器学习算法</li>
+            <li>✓ 统计分析</li>
+            <li>✓ 特征工程</li>
+          </ul>
+        </div>
+        <div class="bg-gradient-to-br from-purple-500/10 to-pink-500/10 border border-purple-500/20 rounded-2xl p-4">
+          <h3 class="text-lg font-bold text-purple-300 mb-3">⚡ 数据工程</h3>
+          <ul class="space-y-2 text-slate-300 text-sm">
+            <li>✓ SQL / 数据库</li>
+            <li>✓ RPA 自动化</li>
+            <li>✓ ETL 流程</li>
+            <li>✓ 数据清洗</li>
+          </ul>
+        </div>
+        <div class="bg-gradient-to-br from-orange-500/10 to-red-500/10 border border-orange-500/20 rounded-2xl p-4">
+          <h3 class="text-lg font-bold text-orange-300 mb-3">📈 商业智能</h3>
+          <ul class="space-y-2 text-slate-300 text-sm">
+            <li>✓ Tableau</li>
+            <li>✓ Power BI</li>
+            <li>✓ 仪表板设计</li>
+            <li>✓ 数据可视化</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- 工作经历 -->
+    <h2 class="mt-12 mb-8 text-2xl font-bold text-white">工作经历</h2>
+    <div class="space-y-6">
+      <!-- 当前职位 -->
+      <div class="bg-slate-900/80 backdrop-blur-xl border border-cyan-500/30 rounded-2xl p-6 md:p-8 hover:border-cyan-500/60 transition-all">
+        <div class="flex items-start gap-4">
+          <div class="flex-shrink-0">
+            <div class="w-12 h-12 rounded-full bg-gradient-to-br from-cyan-400 to-emerald-400 flex items-center justify-center text-xl">
+              💼
+            </div>
+          </div>
+          <div class="flex-1">
+            <div class="flex items-center justify-between mb-2">
+              <h3 class="text-lg font-bold text-white">数据分析师</h3>
+              <span class="text-xs px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-300 border border-cyan-500/40">现在</span>
+            </div>
+            <p class="text-cyan-300 font-semibold mb-2">深圳市凌豪量化数据科技有限公司</p>
+            <p class="text-slate-300 text-sm leading-6">
+              负责供给侧及风控周/月度监控指标体系搭建，提取A/B/C评分卡及资产质量核心数据。围绕重点场景的增长难题，通过Python/SQL整合多维数据开展专题研究，识别业务瓶颈并输出改进策略。负责风险监控看板维护，利用Python/SQL自动化处理日常复杂数据需求。
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="px-3 py-1 text-xs rounded-full bg-blue-500/20 text-blue-300 border border-blue-500/30">Python</span>
+              <span class="px-3 py-1 text-xs rounded-full bg-purple-500/20 text-purple-300 border border-purple-500/30">SQL</span>
+              <span class="px-3 py-1 text-xs rounded-full bg-orange-500/20 text-orange-300 border border-orange-500/30">Tableau</span>
+              <span class="px-3 py-1 text-xs rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">机器学习</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 项目经历 -->
+      <div class="bg-slate-900/80 backdrop-blur-xl border border-emerald-500/30 rounded-2xl p-6 md:p-8 hover:border-emerald-500/60 transition-all">
+        <div class="flex items-start gap-4">
+          <div class="flex-shrink-0">
+            <div class="w-12 h-12 rounded-full bg-gradient-to-br from-emerald-400 to-teal-400 flex items-center justify-center text-xl">
+              📊
+            </div>
+          </div>
+          <div class="flex-1">
+            <h3 class="text-lg font-bold text-white mb-2">金融建模实战</h3>
+            <p class="text-emerald-300 font-semibold mb-2">银行客户流失预测预警模型</p>
+            <p class="text-slate-300 text-sm leading-6 mb-3">
+              作为项目负责人，主导特征工程与建模全链路。抽取10万条客户行为数据，提取30个核心KPIs。采用<span class="text-emerald-400 font-semibold">SMOTE技术</span>解决样本不平衡问题，通过交叉验证与超参数调优，最终实现准确率85%、召回率75%的预警模型。成功识别5000名高风险客户，支持银行实施个性化干预，客户保留率提升15%。
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1 text-xs rounded-full bg-blue-500/20 text-blue-300 border border-blue-500/30">准确率 85%</span>
+              <span class="px-3 py-1 text-xs rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">召回率 75%</span>
+              <span class="px-3 py-1 text-xs rounded-full bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">10万条数据</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 资产估值项目 -->
+      <div class="bg-slate-900/80 backdrop-blur-xl border border-orange-500/30 rounded-2xl p-6 md:p-8 hover:border-orange-500/60 transition-all">
+        <div class="flex items-start gap-4">
+          <div class="flex-shrink-0">
+            <div class="w-12 h-12 rounded-full bg-gradient-to-br from-orange-400 to-red-400 flex items-center justify-center text-xl">
+              🏠
+            </div>
+          </div>
+          <div class="flex-1">
+            <h3 class="text-lg font-bold text-white mb-2">资产估值项目</h3>
+            <p class="text-orange-300 font-semibold mb-2">抵押贷款资产量化估值与风险定价模型</p>
+            <p class="text-slate-300 text-sm leading-6 mb-3">
+              自动化采集5万余条房产交易数据，设计随机延迟方案解决<span class="text-orange-400 font-semibold">SSL拦截难题</span>。利用Pandas实施工流预处理，对混合字符串执行正则化清洗。训练随机森林回归模型，通过计算Feature Importance明确核心价格驱动因子。模型<span class="text-orange-400 font-semibold">R²达0.715</span>，显著优于传统回归模型。产出5类核心业务看板，直接辅助<span class="text-orange-400 font-semibold">LTV风险定价</span>与授信额度动态调整。
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1 text-xs rounded-full bg-orange-500/20 text-orange-300 border border-orange-500/30">5万条数据</span>
+              <span class="px-3 py-1 text-xs rounded-full bg-red-500/20 text-red-300 border border-red-500/30">R² 0.715</span>
+              <span class="px-3 py-1 text-xs rounded-full bg-yellow-500/20 text-yellow-300 border border-yellow-500/30">随机森林</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 联系方式 -->
+    <div class="bg-slate-900/80 backdrop-blur-xl border border-white/10 rounded-3xl p-8 md:p-10 mt-12">
+      <h2 class="mb-6 text-2xl font-bold text-white">让我们连接</h2>
+      <p class="text-base leading-8 text-slate-300 mb-6">
+        如果你对数据分析、金融风控或数据可视化感兴趣，欢迎与我交流。我很乐意讨论数据驱动的解决方案和行业最佳实践。
+      </p>
+      <div class="flex flex-wrap gap-4">
+        <a
+          href="https://x.com/0xKaiBi"
+          target="_blank"
+          class="px-6 py-2 rounded-2xl bg-gradient-to-r from-cyan-500 to-emerald-500 text-white font-semibold hover:from-cyan-600 hover:to-emerald-600 transition-all hover:shadow-lg hover:shadow-cyan-500/50"
+        >
+          Follow on 𝕏
+        </a>
+        <a
+          href="mailto:contact@example.com"
+          class="px-6 py-2 rounded-2xl border border-cyan-500/50 text-cyan-300 font-semibold hover:border-cyan-400 hover:text-cyan-200 transition-all"
+        >
+          发送邮件
+        </a>
+      </div>
+    </div>
+  </section>
+</Layout>

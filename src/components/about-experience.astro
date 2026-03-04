@@ -1,0 +1,22 @@
+---
+const { logo, dates, role, company, description } = Astro.props;
+---
+
+<div class="relative flex flex-col justify-start pl-12">
+  <div
+    class="absolute top-0 left-0 z-40 flex items-center justify-center -translate-x-1/2 glass rounded-full w-14 h-14"
+  >
+    <img src={logo} alt={company} class="w-8 h-8" />
+  </div>
+
+  <p
+    class="text-xs uppercase text-cyan-400 tracking-widest font-semibold"
+  >
+    {dates}
+  </p>
+  <h3 class="my-2 text-lg font-bold text-white">{role}</h3>
+  <p class="mb-2 text-base font-semibold text-emerald-300">{company}</p>
+  <p class="text-sm text-slate-300 leading-relaxed">
+    {description}
+  </p>
+</div>

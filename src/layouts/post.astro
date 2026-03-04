@@ -1,0 +1,52 @@
+---
+import Layout from "./main.astro";
+const { frontmatter } = Astro.props;
+---
+
+<Layout title={frontmatter.title}>
+  <main
+    class="relative z-30 max-w-4xl pb-1 mx-auto mt-10 bg-gradient-to-br from-neutral-900 to-neutral-950 md:rounded-t-md text-neutral-100"
+  >
+    <div
+      class="relative flex flex-col px-5 pt-6 border-t border-b-0 md:border-r md:border-l md:pt-20 lg:px-0 justify-stretch md:rounded-t-2xl border-emerald-500/20"
+    >
+      <div
+        class="absolute top-0 left-0 hidden w-px h-full mt-1 -translate-x-px md:block bg-gradient-to-b from-transparent to-neutral-950"
+      >
+      </div>
+      <div
+        class="absolute top-0 right-0 hidden w-px h-full mt-1 translate-x-px md:block bg-gradient-to-b from-transparent to-neutral-950"
+      >
+      </div>
+      <h1
+        class="w-full max-w-2xl mx-auto text-3xl font-bold leading-tight tracking-tighter text-left md:mb-4 md:text-4xl text-white lg:text-5xl md:leading-none"
+      >
+        {frontmatter.title}
+      </h1>
+      {(frontmatter.category || frontmatter.difficulty) && (
+        <div class="w-full max-w-2xl mx-auto flex items-center gap-3 mt-4 mb-8 flex-wrap">
+          {frontmatter.category && (
+            <span class="px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-200 text-xs border border-cyan-500/30">
+              {frontmatter.category}
+            </span>
+          )}
+          {frontmatter.difficulty && (
+            <span class={`px-3 py-1 rounded-full text-xs border ${
+              frontmatter.difficulty === "初级" ? "bg-cyan-500/20 text-cyan-200 border-cyan-500/30" :
+              frontmatter.difficulty === "中级" ? "bg-emerald-500/20 text-emerald-200 border-emerald-500/30" :
+              "bg-red-500/20 text-red-200 border-red-500/30"
+            }`}>
+              {frontmatter.difficulty}
+            </span>
+          )}
+        </div>
+      )}
+    </div>
+
+    <article
+      class="w-full max-w-2xl mx-auto mb-20 prose-sm prose px-7 lg:px-0 lg:prose-lg prose-invert prose-table:overflow-x-auto prose-table:block prose-table:w-full prose-table:border-collapse prose-table:border-spacing-0 prose-thead:bg-neutral-800 prose-thead:border-b prose-thead:border-emerald-500/30 prose-th:px-4 prose-th:py-3 prose-th:text-left prose-th:font-semibold prose-th:text-cyan-200 prose-tbody:divide-y prose-tbody:divide-neutral-700 prose-tr:hover:bg-neutral-800/50 prose-td:px-4 prose-td:py-3 prose-td:text-neutral-300 prose-tr:nth-child-even:bg-neutral-900/50 prose-code:bg-neutral-800 prose-code:text-cyan-200 prose-code:px-1.5 prose-code:py-0.5 prose-code:rounded prose-code:before:content-none prose-code:after:content-none prose-pre:bg-neutral-800 prose-pre:border prose-pre:border-neutral-700 prose-pre:rounded-lg prose-pre:p-4 prose-pre:overflow-x-auto prose-a:text-cyan-400 prose-a:hover:text-cyan-300 prose-strong:text-emerald-300 prose-h1:text-white prose-h2:text-emerald-300 prose-h3:text-cyan-300 prose-h4:text-neutral-200"
+    >
+      <slot />
+    </article>
+  </main>
+</Layout>

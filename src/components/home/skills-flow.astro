@@ -1,0 +1,96 @@
+---
+const skillCategories = [
+  {
+    category: "数据建模",
+    icon: "🧠",
+    color: "from-blue-500 to-cyan-500",
+    skills: [
+      { name: "Python", level: "expert", icon: "🐍", color: "blue" },
+      { name: "Sklearn", level: "expert", icon: "🤖", color: "blue" },
+      { name: "机器学习", level: "expert", icon: "⚙️", color: "blue" },
+      { name: "统计分析", level: "expert", icon: "📊", color: "blue" },
+    ]
+  },
+  {
+    category: "数据工程",
+    icon: "⚡",
+    color: "from-purple-500 to-pink-500",
+    skills: [
+      { name: "SQL", level: "expert", icon: "🗄️", color: "purple" },
+      { name: "RPA", level: "advanced", icon: "🔄", color: "purple" },
+      { name: "ETL", level: "advanced", icon: "🔀", color: "purple" },
+      { name: "数据清洗", level: "expert", icon: "🧹", color: "purple" },
+    ]
+  },
+  {
+    category: "商业智能",
+    icon: "📈",
+    color: "from-orange-500 to-red-500",
+    skills: [
+      { name: "Tableau", level: "advanced", icon: "📊", color: "orange" },
+      { name: "Power BI", level: "advanced", icon: "📈", color: "orange" },
+      { name: "可视化", level: "expert", icon: "🎨", color: "orange" },
+      { name: "仪表板", level: "advanced", icon: "🖥️", color: "orange" },
+    ]
+  }
+];
+
+const levelLabels = {
+  expert: "精通",
+  advanced: "进阶",
+  intermediate: "中级",
+};
+---
+
+<div class="glass-lg p-8 rounded-3xl">
+  <div class="flex items-center gap-3 mb-8">
+    <svg class="w-6 h-6 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+    </svg>
+    <h3 class="text-lg font-bold text-white">技能体系</h3>
+  </div>
+
+  <!-- 技能分类卡片 -->
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    {skillCategories.map((category) => (
+      <div class={`bg-gradient-to-br ${category.color} bg-opacity-10 border border-white/20 rounded-2xl p-6 hover:border-white/40 transition-all`}>
+        <div class="flex items-center gap-2 mb-4">
+          <span class="text-2xl">{category.icon}</span>
+          <h4 class="text-lg font-bold text-white">{category.category}</h4>
+        </div>
+
+        <div class="space-y-3">
+          {category.skills.map((skill) => (
+            <div class="group relative">
+              <div class="flex items-center justify-between p-2 rounded-lg hover:bg-white/5 transition-colors">
+                <div class="flex items-center gap-2">
+                  <span class="text-lg">{skill.icon}</span>
+                  <span class="text-sm font-semibold text-white">{skill.name}</span>
+                </div>
+                <span class="text-xs px-2 py-1 rounded-full bg-white/10 text-cyan-200">
+                  {levelLabels[skill.level]}
+                </span>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    ))}
+  </div>
+
+  <!-- 技能统计 -->
+  <div class="mt-8 pt-6 border-t border-white/10 grid grid-cols-3 gap-4">
+    <div class="text-center">
+      <div class="text-2xl font-bold text-blue-400">4</div>
+      <div class="text-xs text-neutral-400 mt-1">数据建模</div>
+    </div>
+    <div class="text-center">
+      <div class="text-2xl font-bold text-purple-400">4</div>
+      <div class="text-xs text-neutral-400 mt-1">数据工程</div>
+    </div>
+    <div class="text-center">
+      <div class="text-2xl font-bold text-orange-400">4</div>
+      <div class="text-xs text-neutral-400 mt-1">商业智能</div>
+    </div>
+  </div>
+</div>

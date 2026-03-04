@@ -1,0 +1,23 @@
+[
+	{
+		"dates": "现在 · 数据分析师",
+		"role": "高级数据分析师",
+		"company": "互联网大厂",
+		"description": "负责用户行为分析、数据挖掘和商业智能系统开发。建立数据驱动的决策体系，支撑产品和运营决策。",
+		"logo": "/assets/images/experiences/tech.ico"
+	},
+	{
+		"dates": "中期 · 金融数据分析",
+		"role": "风控分析师",
+		"company": "金融科技公司",
+		"description": "构建信用评分卡模型、风险预警系统。使用机器学习算法进行客户流失预测和欺诈检测。",
+		"logo": "/assets/images/experiences/finance.ico"
+	},
+	{
+		"dates": "前期 · 跨境电商数据",
+		"role": "数据分析师",
+		"company": "跨境电商平台",
+		"description": "负责销售数据分析、用户画像构建、转化率优化。使用Tableau和Power BI创建数据可视化仪表板。",
+		"logo": "/assets/images/experiences/ecommerce.ico"
+	}
+]

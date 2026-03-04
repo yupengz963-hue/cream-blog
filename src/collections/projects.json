@@ -1,0 +1,23 @@
+[
+	{
+		"name": "银行客户流失预测预警模型",
+		"description": "准确率85%、召回率75%的机器学习流失预警系统，成功识别5000名高风险客户",
+		"image": "/assets/images/projects/churn-prediction.png",
+		"url": "/post/churn-prediction",
+		"icon": "📡"
+	},
+	{
+		"name": "抵押贷款资产量化估值模型",
+		"description": "采集5万余条房产数据，R²达0.715的资产评估系统，支持动态风险定价",
+		"image": "/assets/images/projects/asset-valuation.png",
+		"url": "/post/asset-valuation",
+		"icon": "📈"
+	},
+	{
+		"name": "实时金融业务监控看板",
+		"description": "从20小时/周缩短至5分钟级准实时更新的自动化监控系统，数据一致性96%+",
+		"image": "/assets/images/projects/monitoring-dashboard.png",
+		"url": "/post/financial-dashboard",
+		"icon": "🛡️"
+	}
+]

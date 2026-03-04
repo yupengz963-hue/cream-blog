@@ -1,0 +1,10 @@
+---
+const { link, text } = Astro.props;
+---
+
+<a
+  href={link}
+  class="inline-flex w-auto px-8 py-3 mt-6 text-sm font-bold duration-300 ease-out border rounded-2xl bg-gradient-to-r from-cyan-500 to-emerald-500 text-white border-transparent hover:from-cyan-600 hover:to-emerald-600 hover:shadow-lg hover:shadow-emerald-500/50 hover:scale-105 transition-all"
+>
+  {text}
+</a>

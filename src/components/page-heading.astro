@@ -1,0 +1,16 @@
+---
+const { title, description } = Astro.props;
+---
+
+<div class="relative z-20 w-full mx-auto lg:mx-0 mb-12">
+  <h2
+    class="text-4xl md:text-5xl font-bold tracking-tight text-white bg-gradient-to-r from-cyan-300 to-emerald-300 bg-clip-text text-transparent"
+  >
+    {title}
+  </h2>
+  <p
+    class="mt-4 text-base md:text-lg leading-8 text-slate-300"
+  >
+    {description}
+  </p>
+</div>
